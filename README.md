@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Rishan Reddy. I like to build things." src="https://shieldcn.dev/header/dots.svg.svg?title=Rishan+Reddy&amp;height=260&amp;width=880&amp;mode=dark&amp;border=false&amp;gradient=020617,0c4a6e,0369a1,135&amp;titleColor=ffffff&amp;subtitleColor=bae6fd&amp;font=space-grotesk&amp;subtitle=I+like+to+build+things&amp;logo=lu%3ACode&amp;logoColor=ffffff" width="100%">
+  <img alt="Rishan Reddy. I like to build things." src="https://shieldcn.dev/header/graph.svg?width=880&amp;font=space-grotesk&amp;mode=dark&amp;title=Rishan+Reddy&amp;subtitle=I+like+to+build+things&amp;height=260&amp;logo=lu%3ACode&amp;bg=0a0a0a&amp;titleColor=ffffff&amp;subtitleColor=a1a1aa&amp;logoColor=38bdf8" width="100%">
 </p>
 
 <p align="center">
@@ -7,11 +7,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.clubbyup.com"><img alt="ClubbyUp. Run your club. Skip the spreadsheets." src="https://shieldcn.dev/header/glow.svg.svg?title=ClubbyUp&amp;height=200&amp;width=880&amp;mode=dark&amp;border=false&amp;gradient=020617,0c4a6e,0369a1,135&amp;titleColor=ffffff&amp;subtitleColor=bae6fd&amp;font=space-grotesk&amp;subtitle=Run+your+club.+Skip+the+spreadsheets.&amp;logo=lu%3AQrCode&amp;logoColor=ffffff" width="100%"></a>
+  <a href="https://www.clubbyup.com"><img alt="ClubbyUp. Run your club. Skip the spreadsheets." src="https://shieldcn.dev/header/graph.svg?width=880&amp;font=space-grotesk&amp;mode=dark&amp;title=ClubbyUp&amp;subtitle=Run+your+club.+Skip+the+spreadsheets.&amp;height=200&amp;logo=lu%3AQrCode&amp;bg=0a0a0a&amp;titleColor=ffffff&amp;subtitleColor=a1a1aa&amp;logoColor=38bdf8" width="100%"></a>
 </p>
 
 <p align="center">
-  <img alt="Skills" src="https://shieldcn.dev/header/dots.svg.svg?title=Skills&amp;height=100&amp;width=880&amp;mode=dark&amp;border=false&amp;gradient=020617,0c4a6e,0369a1,135&amp;titleColor=ffffff&amp;subtitleColor=bae6fd&amp;font=space-grotesk" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/transparent.svg?width=880&amp;font=space-grotesk&amp;mode=dark&amp;title=Skills&amp;height=100&amp;border=false&amp;titleColor=ffffff">
+    <img alt="Skills" src="https://shieldcn.dev/header/transparent.svg?width=880&amp;font=space-grotesk&amp;mode=light&amp;title=Skills&amp;height=100&amp;border=false&amp;titleColor=1f2328" width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -49,7 +52,10 @@
 </p>
 
 <p align="center">
-  <img alt="Activity" src="https://shieldcn.dev/header/dots.svg.svg?title=Activity&amp;height=100&amp;width=880&amp;mode=dark&amp;border=false&amp;gradient=020617,0c4a6e,0369a1,135&amp;titleColor=ffffff&amp;subtitleColor=bae6fd&amp;font=space-grotesk" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/transparent.svg?width=880&amp;font=space-grotesk&amp;mode=dark&amp;title=Activity&amp;height=100&amp;border=false&amp;titleColor=ffffff">
+    <img alt="Activity" src="https://shieldcn.dev/header/transparent.svg?width=880&amp;font=space-grotesk&amp;mode=light&amp;title=Activity&amp;height=100&amp;border=false&amp;titleColor=1f2328" width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -71,5 +77,8 @@
 </p>
 
 <p align="center">
-  <img alt="Thanks for stopping by" src="https://shieldcn.dev/header/grid.svg.svg?title=Thanks+for+stopping+by&amp;height=140&amp;width=880&amp;mode=dark&amp;border=false&amp;gradient=020617,0c4a6e,0369a1,135&amp;titleColor=ffffff&amp;subtitleColor=bae6fd&amp;font=space-grotesk" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/transparent.svg?width=880&amp;font=space-grotesk&amp;mode=dark&amp;title=Thanks+for+stopping+by&amp;height=120&amp;border=false&amp;titleColor=ffffff">
+    <img alt="Thanks for stopping by" src="https://shieldcn.dev/header/transparent.svg?width=880&amp;font=space-grotesk&amp;mode=light&amp;title=Thanks+for+stopping+by&amp;height=120&amp;border=false&amp;titleColor=1f2328" width="100%">
+  </picture>
 </p>
