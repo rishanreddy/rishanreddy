@@ -37,7 +37,15 @@
   <img alt="Stripe" src="https://shieldcn.dev/badge/Stripe-635bff.svg?logo=stripe&amp;color=635bff&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
   <img alt="Docker" src="https://shieldcn.dev/badge/Docker-2496ed.svg?logo=docker&amp;color=2496ed&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
   <img alt="AWS" src="https://shieldcn.dev/badge/AWS-d97706.svg?logo=ri%3AFaAws&amp;color=d97706&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
+</p>
+
+<p align="center">
   <img alt="PyTorch" src="https://shieldcn.dev/badge/PyTorch-ee4c2c.svg?logo=pytorch&amp;color=ee4c2c&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
+  <img alt="TensorFlow" src="https://shieldcn.dev/badge/TensorFlow-ff6f00.svg?logo=tensorflow&amp;color=ff6f00&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
+  <img alt="scikit-learn" src="https://shieldcn.dev/badge/scikit--learn-f7931e.svg?logo=scikitlearn&amp;color=f7931e&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
+  <img alt="OpenCV" src="https://shieldcn.dev/badge/OpenCV-5c3ee8.svg?logo=opencv&amp;color=5c3ee8&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
+  <img alt="Hugging Face" src="https://shieldcn.dev/badge/Hugging_Face-b45309.svg?logo=huggingface&amp;color=b45309&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
+  <img alt="LangChain" src="https://shieldcn.dev/badge/LangChain-1c7c54.svg?logo=langchain&amp;color=1c7c54&amp;logoColor=ffffff&amp;valueColor=ffffff&amp;mode=dark&amp;animate=shimmer">
 </p>
 
 <p align="center">
